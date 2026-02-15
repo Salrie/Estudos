@@ -1,0 +1,5 @@
+digitos = str(input("Digite um numero de 0 a 9999: "))
+print(f"unidades: {digitos[3]}")
+print(f"dezena: {digitos[2]}")
+print(f"centena: {digitos[1]}")
+print(f"milhar: {digitos[0]}")

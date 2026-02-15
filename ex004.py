@@ -1,0 +1,2 @@
+teste = input("Digite algo: ")
+print(type(teste),teste.isalnum(),teste.isalpha(),teste.isascii(),teste.isdecimal(),teste.isdigit(),teste.isidentifier(),teste.islower(),teste.isnumeric(),teste.isprintable(),teste.isspace(),teste.istitle(),teste.isupper()) 
